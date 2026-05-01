@@ -1,0 +1,14 @@
+streamlit - UI framework 
+sqlite3 - connect to db , run sql queries , store data 
+hashlib - convert password in encrypted string 
+pandas - data handling 
+plotly.expresss as px - px(quick charts)
+plotly.graph_objects as go(advanced costumisation)
+os - file handling 
+io - memory file handling 
+json - structured data 
+fpdf - pdf report card 
+from sklearn.ensemble import RandomForestClassifier - prediction 
+from sklearn.preprocessing import LabelEncoder- convert text -> numbers 
+import numpy as np - arrays 
+st.ste_page_config() title icon layout 
